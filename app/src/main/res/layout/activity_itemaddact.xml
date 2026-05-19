@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="18dp"
+    tools:context=".itemaddact">
+    <TextView
+        android:id="@+id/addcustitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:text="Add New Item"
+        android:textColor="@color/blue"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
+    <EditText
+        android:id="@+id/itname"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Enter Item Name"
+
+        android:padding="12dp"
+        android:textSize="20sp"
+        android:layout_below="@+id/addcustitle"
+        android:background="@drawable/border"
+        android:layout_marginTop="16dp"
+        android:maxLines="1"/>
+    <EditText
+        android:id="@+id/itprice"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:inputType="phone"
+        android:hint="Enter Item Price."
+        android:padding="12dp"
+        android:textSize="20sp"
+        android:layout_below="@+id/itname"
+        android:background="@drawable/border"
+        android:layout_marginTop="16dp"
+        android:maxLines="1"/>
+    <Button
+        android:id="@+id/add2"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="ADD"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/blue"
+        android:layout_below="@id/itprice"
+        android:layout_marginTop="16dp"/>
+
+</RelativeLayout>

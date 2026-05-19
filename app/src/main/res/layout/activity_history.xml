@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".History">
+    <TextView
+        android:id="@+id/h1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="History"
+        android:gravity="center"
+        android:textSize="18dp"
+        android:textColor="@color/blue"
+        android:textStyle="bold"
+        />
+    <ImageView
+        android:layout_below="@+id/h1"
+        android:id="@+id/date1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/baseline_calendar_month_24"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="10dp" />
+    <TextView
+        android:layout_below="@+id/h1"
+        android:id="@+id/stattdate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="start"
+        android:layout_toRightOf="@+id/date1"
+        android:layout_marginTop="10dp"
+        android:textStyle="bold"
+        android:textColor="@color/blue"
+        android:textSize="18dp"/>
+    <ImageView
+        android:layout_below="@+id/h1"
+        android:id="@+id/date2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="100dp"
+        android:src="@drawable/baseline_calendar_month_24"
+        android:layout_marginTop="10dp" />
+
+    <TextView
+        android:layout_below="@+id/h1"
+        android:id="@+id/enddate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="10dp"
+        android:text="end"
+        android:textColor="@color/blue"
+        android:textSize="18dp"
+        android:textStyle="bold" />
+   <!--- <Spinner
+        android:id="@+id/cusspinnerone"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/border"
+        android:textColor="@color/blue"
+        />-->
+    <!--<AutoCompleteTextView
+        android:id="@+id/cusspinnerone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/lavender"
+        android:textSize="16sp"
+        android:drawableEnd="@android:drawable/ic_menu_search"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/border"
+        android:padding="8dp"
+        android:completionThreshold="1" />-->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/customerDropdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="70dp"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+        <AutoCompleteTextView
+            android:id="@+id/cusspinnerone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/blue"
+            android:textSize="16sp"
+            android:drawableEnd="@android:drawable/ic_menu_search"
+            android:layout_marginTop="50dp"
+            android:background="@drawable/border"
+            android:padding="8dp"
+            android:completionThreshold="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <Button
+        android:id="@+id/v1"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="VIEW"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/blue"
+        android:layout_below="@+id/customerDropdown"
+        android:layout_marginTop="20dp"
+        />
+    <TextView
+        android:id="@+id/pay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/v1"
+        android:text="Total Amount:"
+        android:textColor="@color/blue"
+        android:textSize="18dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/payable"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/v1"
+        android:layout_toRightOf="@+id/pay"
+        android:text=" Total"
+        android:textColor="@color/blue"
+        android:textSize="18dp"
+        android:textStyle="bold" />
+    <RelativeLayout
+        android:id="@+id/set"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/v1"
+        android:layout_marginTop="30dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/orderdetail1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </RelativeLayout>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/do1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="20dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginStart="16dp"
+        android:src="@drawable/baseline_add_24"
+        app:tint="@color/white"
+        android:backgroundTint="@color/blue"/>
+</RelativeLayout>
+
+

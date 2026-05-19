@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Tea_v6" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#304FFE</item>
+        <item name="colorPrimaryVariant">#F0E73B</item>
+        <item name="colorOnPrimary">#304FFE</item>
+        <item name="android:statusBarColor">#2962FF</item>
+    </style>
+
+    <style name="Theme.Tea_v6" parent="Base.Theme.Tea_v6" />
+
+</resources>

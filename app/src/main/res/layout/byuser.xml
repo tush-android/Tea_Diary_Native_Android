@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/black"
+    android:padding="16dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    app:cardUseCompatPadding="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:id="@+id/cusmobile1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Oreder Date:"
+                android:textColor="#072A8A"
+                android:textSize="18dp"
+                android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/dateoforder1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@+id/cusmobile1"
+                android:textColor="#8A0716"
+                android:textSize="18dp" />
+            <TextView
+                android:id="@+id/totalPri1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Heloo"
+                android:textSize="18dp"
+                android:layout_below="@+id/cusmobile1"
+                android:textStyle="bold"
+                android:textColor="@color/lavender" />
+            <ImageView
+                android:id="@+id/up2"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="30dp"
+                app:tint="#072A8A"
+                android:src="@drawable/baseline_edit_24" />
+            <ImageView
+                android:id="@+id/de2"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                app:tint="#072A8A"
+                android:src="@drawable/baseline_delete_24" />
+        </RelativeLayout>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="18dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".billupdate">
+    <TextView
+        android:id="@+id/editbill"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:text="Update Bill"
+        android:textColor="@color/blue"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/customerfullname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/editbill"
+        android:layout_marginTop="24dp"
+        android:text="Customer Name:-"
+        android:textColor="@color/blue"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/cust"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/editbill"
+        android:layout_marginTop="24dp"
+        android:text=""
+        android:layout_toRightOf="@+id/customerfullname"
+        android:textColor="@color/blue"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+    <TextView
+        android:id="@+id/totalAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/customerfullname"
+        android:layout_marginTop="12dp"
+        android:text="Total Amount:- Rs."
+        android:textColor="@color/blue"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/Amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/cust"
+        android:layout_toRightOf="@+id/totalAmount"
+        android:layout_marginTop="12dp"
+        android:text=""
+        android:textColor="@color/blue"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/PaidAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/totalAmount"
+        android:layout_marginTop="12dp"
+        android:text="Total Paid:- Rs."
+        android:textColor="@color/blue"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/paAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/Amount"
+        android:layout_toRightOf="@+id/PaidAmount"
+        android:layout_marginTop="12dp"
+        android:text=""
+        android:textColor="#049112"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/reAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/PaidAmount"
+        android:layout_marginTop="12dp"
+        android:text="Remaining Amount:- Rs."
+        android:textColor="@color/blue"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/rrAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/paAmount"
+        android:layout_toRightOf="@+id/reAmount"
+        android:layout_marginTop="12dp"
+        android:text=""
+        android:textColor="#B10707"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+    <TextView
+        android:id="@+id/cAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/reAmount"
+        android:layout_marginTop="12dp"
+        android:text="Cradit:- Rs."
+        android:textColor="@color/blue"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/cr"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/rrAmount"
+        android:layout_toRightOf="@+id/cAmount"
+        android:layout_marginTop="12dp"
+        android:text=""
+        android:textColor="#B10707"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/abuser"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_below="@+id/cAmount"
+        android:layout_marginTop="17dp"
+        android:inputType="phone"
+        android:textSize="20sp"
+        android:textColor="@color/blue"
+        android:hint="Enter Amount Paid By Customer"
+        android:background="@drawable/border" />
+
+    <Button
+        android:id="@+id/paying"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_below="@id/abuser"
+        android:layout_marginTop="25dp"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/blue"
+        android:text="PAY" />
+
+
+</RelativeLayout>

@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".orderupdate">
+
+    <TextView
+        android:id="@+id/customerLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Update Customer Order"
+        android:textSize="24sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="20dp"/>
+    <TextView
+        android:id="@+id/customeName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Update Customer Name"
+        android:textSize="18sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="20dp"/>
+    <TextView
+        android:id="@+id/odate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="OrderDate"
+        android:textSize="18sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="20dp"/>
+    <TextView
+        android:id="@+id/order"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="139dp"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:text="Order Item"
+        android:textSize="18sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TableLayout
+            android:id="@+id/tablemenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:stretchColumns="1">
+            <!--  <TableRow>
+                  <TextView
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:text="ITEM Name"
+                      android:textStyle="bold"
+                      android:textSize="18dp"/>
+
+                  <TextView
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:layout_gravity="center"
+                      android:text="QUANTITY"
+                      android:textSize="18dp"
+                      android:textStyle="bold" />
+
+                  <TextView
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:text="PRICE(₹)"
+                      android:textStyle="bold"
+                      android:layout_gravity="end"
+                      android:textSize="18dp"/>
+              </TableRow>-->
+
+            <!--<ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="329dp">
+             <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/item_name"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="16sp" />
+
+                    <ImageButton
+                        android:id="@+id/decrease_button"
+                        android:layout_width="30dp"
+                        android:layout_height="28dp"
+                        android:src="@drawable/minus2"
+                        android:layout_marginStart="58dp"/>
+
+                    <EditText
+                        android:id="@+id/quantity_edit_text"
+                        android:layout_width="50dp"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:textAlignment="center" />
+
+                    <ImageButton
+                        android:id="@+id/increase_button"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:src="@drawable/plus" />
+                    <TextView
+                        android:id="@+id/item_price"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/total_price"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="16sp" />
+                </LinearLayout>
+            </ScrollView>-->
+            <!--   <ScrollView
+                   android:layout_width="match_parent"
+                   android:layout_height="329dp">
+
+
+                   <TableLayout
+                       android:layout_width="match_parent"
+                       android:layout_height="wrap_content"
+                       android:padding="16dp"
+                       android:orientation="vertical">
+
+
+                       <TableRow
+                           android:layout_width="391dp"
+                           android:layout_height="match_parent"
+                           android:gravity="center_vertical"
+                           android:orientation="horizontal"
+                           android:padding="8dp">
+
+
+                           <TextView
+                               android:id="@+id/item_name"
+                               android:layout_width="0dp"
+                               android:layout_height="wrap_content"
+                               android:layout_weight="1"
+                               android:ellipsize="end"
+                               android:maxLines="1"
+                               android:paddingEnd="8dp"
+                               android:text="Item Name"
+                               android:textSize="16sp" />
+                           <ImageButton
+                               android:id="@+id/decrease_button"
+                               android:layout_width="40dp"
+                               android:layout_height="40dp"
+                               android:layout_marginStart="8dp"
+                               android:src="@drawable/minus2" />
+                           <EditText
+                               android:id="@+id/quantity_edit_text"
+                               android:layout_width="60dp"
+                               android:layout_height="wrap_content"
+                               android:inputType="number"
+                               android:text="1"
+                               android:textAlignment="center" />
+                           <ImageButton
+                               android:id="@+id/increase_button"
+                               android:layout_width="40dp"
+                               android:layout_height="40dp"
+                               android:layout_marginStart="8dp"
+                               android:src="@drawable/plus" />
+                           <TextView
+                               android:id="@+id/item_price"
+                               android:layout_width="0dp"
+                               android:layout_height="wrap_content"
+                               android:layout_weight="1"
+                               android:gravity="end"
+                               android:paddingEnd="8dp"
+                               android:text="Item Price"
+                               android:textSize="16sp" />
+                           <TextView
+                               android:id="@+id/total_price"
+                               android:layout_width="57dp"
+                               android:layout_height="wrap_content"
+                               android:gravity="end"
+                               android:text="Total Price"
+                               android:textSize="16sp" />
+                       </TableRow>
+                   </TableLayout>
+               </ScrollView>-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.5"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:gravity="start"
+                    android:text="Item Name" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.5"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:gravity="end"
+                    android:text="Quantity" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:gravity="end"
+                    android:text="Price" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="16sp"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:gravity="end"
+                    android:text="Total" />
+            </LinearLayout>
+            <ScrollView
+                android:id="@+id/scrollone"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_below="@+id/orderDetails"
+                android:layout_marginTop="16dp">
+
+                <!-- This LinearLayout will hold all the dynamic rows of items -->
+                <LinearLayout
+                    android:id="@+id/linear_layout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Dynamic rows will be added here -->
+                </LinearLayout>
+
+            </ScrollView>
+        </TableLayout>
+
+    </LinearLayout>
+
+
+
+
+    <LinearLayout
+        android:id="@+id/total1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/scroll">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Total Price: "
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/totalPriceTextViewone"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0.00"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            android:textAlignment="textEnd"/>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/u1"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_alignParentStart="true"
+            android:layout_weight="0.5"
+            android:text="Update"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/blue"
+            android:layout_marginEnd="8dp"/>
+    </LinearLayout>
+</LinearLayout>
